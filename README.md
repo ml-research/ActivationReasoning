@@ -15,6 +15,14 @@ It transforms continuous activations into logical propositions and applies expli
 ![Diagram](images/main.svg)
 
 
+## Funding
+
+![German Federal Ministry for Economic Affairs and Energy and European Union NextGenerationEU funding logos](images/bmwe-nextgenerationeu-en.png)
+
+**Funded by the European Union – NextGenerationEU**
+
+This work was supported by the German Federal Ministry for Economic Affairs and Energy (BMWE) and the European Union – NextGenerationEU – through the project “EU-SAI: Souveräne KI für Europa” (grant no. 13IPC040G).
+
 ## 🧩 Key Features
 
 * **Logic in Latent Space:** Apply symbolic rules over latent activations.
